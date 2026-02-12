@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kunal Patil | Web Developer & Video Editor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+
+  <nav id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+          KP
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="hover:text-purple-400 transition">Home</a>
+          <a href="#about" class="hover:text-purple-400 transition">About</a>
+          <a href="#web-dev" class="hover:text-purple-400 transition">Web Dev</a>
+          <a href="#video-editing" class="hover:text-purple-400 transition">Video Editing</a>
+          <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+        </div>
+
+        <button id="menu-button" class="md:hidden">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+        <a href="#home" class="block py-2 hover:text-purple-400 transition">Home</a>
+        <a href="#about" class="block py-2 hover:text-purple-400 transition">About</a>
+        <a href="#web-dev" class="block py-2 hover:text-purple-400 transition">Web Dev</a>
+        <a href="#video-editing" class="block py-2 hover:text-purple-400 transition">Video Editing</a>
+        <a href="#contact" class="block py-2 hover:text-purple-400 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+    <div class="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-black to-pink-900/20"></div>
+    
+    <div class="relative z-10 text-center px-6 animate-fadeInUp">
+      <div class="mb-6">
+        <div class="inline-block animate-float">
+          <div class="w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-4xl font-bold mb-6">
+            KP
+          </div>
+        </div>
+      </div>
+      
+      <h1 class="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-400 to-purple-400 bg-clip-text text-transparent animate-pulse-slow">
+        Kunal Patil
+      </h1>
+      
+      <div class="text-2xl md:text-4xl mb-8 text-gray-300">
+        <span>💻 Web Developer</span>
+        <span class="mx-4 text-purple-400">•</span>
+        <span>🎬 Video Editor</span>
+      </div>
+      
+      <p class="text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
+        Building high-converting websites that transform businesses and drive sales growth
+      </p>
+
+      <div class="flex gap-4 justify-center flex-wrap">
+        <a href="#web-dev" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 px-8 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
+          View My Work →
+        </a>
+        <a href="#contact" class="border-2 border-purple-500 hover:bg-purple-500/20 px-8 py-4 rounded-full font-semibold transition-all">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="min-h-screen flex items-center py-20 px-6">
+    <div class="max-w-6xl mx-auto w-full">
+      <h2 class="text-5xl font-bold mb-12 text-center bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+        About Me
+      </h2>
+      
+      <div class="mb-16 bg-gradient-to-br from-purple-900/30 to-pink-900/30 border border-purple-500/30 rounded-3xl p-12 text-center">
+        <h3 class="text-4xl font-bold mb-4">I Build Websites That Increase Business Sales</h3>
+        <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+          Converting visitors into customers through strategic design and seamless experiences
+        </p>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <div class="text-5xl font-bold text-purple-400 mb-2">150+</div>
+            <div class="text-gray-400">Websites Delivered</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold text-pink-400 mb-2">3x</div>
+            <div class="text-gray-400">Average Sales Increase</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold text-purple-400 mb-2">98%</div>
+            <div class="text-gray-400">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="web-dev" class="min-h-screen py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl font-bold mb-4 text-center bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+        Websites That Drive Business Growth
+      </h2>
+      <p class="text-center text-gray-400 mb-12">Real results for real businesses</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition-all transform hover:scale-105">
+          <div class="text-6xl mb-4">🛒</div>
+          <h3 class="text-2xl font-bold mb-2">E-Commerce Platform</h3>
+          <p class="text-gray-400 mb-4">Full-stack online store with payment integration</p>
+          <div class="bg-green-500/10 border border-green-500/30 rounded-lg px-4 py-2 mb-4 inline-block">
+            <span class="text-green-400 font-semibold">📈 +250% Revenue Increase</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">React</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Node.js</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">MongoDB</span>
+          </div>
+        </div>
+
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition-all transform hover:scale-105">
+          <div class="text-6xl mb-4">🍽️</div>
+          <h3 class="text-2xl font-bold mb-2">Restaurant Booking System</h3>
+          <p class="text-gray-400 mb-4">Online reservation platform with real-time availability</p>
+          <div class="bg-green-500/10 border border-green-500/30 rounded-lg px-4 py-2 mb-4 inline-block">
+            <span class="text-green-400 font-semibold">📈 +180% Bookings</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">React</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">TypeScript</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Firebase</span>
+          </div>
+        </div>
+
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition-all transform hover:scale-105">
+          <div class="text-6xl mb-4">💼</div>
+          <h3 class="text-2xl font-bold mb-2">SaaS Landing Page</h3>
+          <p class="text-gray-400 mb-4">High-converting landing page for software product</p>
+          <div class="bg-green-500/10 border border-green-500/30 rounded-lg px-4 py-2 mb-4 inline-block">
+            <span class="text-green-400 font-semibold">📈 42% Conversion Rate</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Next.js</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Tailwind</span>
+          </div>
+        </div>
+
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition-all transform hover:scale-105">
+          <div class="text-6xl mb-4">🏠</div>
+          <h3 class="text-2xl font-bold mb-2">Real Estate Platform</h3>
+          <p class="text-gray-400 mb-4">Property listing and search application</p>
+          <div class="bg-green-500/10 border border-green-500/30 rounded-lg px-4 py-2 mb-4 inline-block">
+            <span class="text-green-400 font-semibold">📈 +5K Monthly Leads</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Next.js</span>
+            <span class="bg-purple-500/20 px-3 py-1 rounded-full text-sm">Supabase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="video-editing" class="min-h-screen py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl font-bold mb-4 text-center bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+        Video Editing
+      </h2>
+      <p class="text-center text-gray-400 mb-12">Recent video projects</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden">
+          <div class="aspect-video bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center text-8xl">
+            🎬
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Corporate Branding Video</h3>
+            <p class="text-gray-400 mb-4">Brand story video for tech startup</p>
+            <div class="flex gap-4 text-sm text-gray-500">
+              <span>⏱️ 2:30</span>
+              <span>👁️ 50K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden">
+          <div class="aspect-video bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center text-8xl">
+            📱
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Product Launch Campaign</h3>
+            <p class="text-gray-400 mb-4">Social media campaign for product release</p>
+            <div class="flex gap-4 text-sm text-gray-500">
+              <span>⏱️ 1:15</span>
+              <span>👁️ 120K views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="min-h-screen flex items-center py-20 px-6">
+    <div class="max-w-4xl mx-auto w-full">
+      <h2 class="text-5xl font-bold mb-4 text-center bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+        Let's Work Together
+      </h2>
+      <p class="text-center text-gray-400 mb-12">
+        Have a project in mind? Let's create something amazing!
+      </p>
+
+      <form id="contact-form" class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8">
+        <div class="grid md:grid-cols-2_gap-6 mb-6">
+          <input type="text" id="name" placeholder="Your Name" required class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-purple-500 focus:outline-none" />
+          <input type="email" id="email" placeholder="Your Email" required class="bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-purple-500 focus:outline-none" />
+        </div>
+        <input type="text" id="subject" placeholder="Subject" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 mb-6 focus:border-purple-500 focus:outline-none" />
+        <textarea id="message" placeholder="Your Message" required rows="6" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 mb-6 focus:border-purple-500 focus:outline-none resize-none"></textarea>
+        <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 py-4 rounded-xl font-bold transition-all transform hover:scale-105">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 py-8 px-6">
+    <div class="max-w-7xl mx-auto text-center text-gray-400">
+      <p>© 2026 Kunal Patil. All rights reserved.</p>
+      <p class="text-sm mt-2">Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
